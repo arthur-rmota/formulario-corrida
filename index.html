@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>Formulario De Inscrição</title>
+    <link rel="stylesheet " href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&family=Oswald:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+   <form> 
+     <header class="topo">
+        <div>
+            <img src="banner.jpg" class="banner">
+        </div>
+        <br>
+        <div class="titulo">
+            <h1> Formulário de Inscrição para Corrida</h1>
+        </div>
+    </header>
+    <div class="form-item">
+        <div class="form-title">
+            <P> 1. Nome Completo </P>
+        </div>
+        <input type="text" id="Name" name="Nome" placeholder="Digite Seu Nome Completo:">
+    </div>
+    <div class="container">
+        <div class="caixa">
+            <p> 2. Email </p>
+            <input type="email" id="email" name="E-mail" placeholder="Digite Seu E-mail:">
+        </div>
+        <div class="caixa">
+            <p> 3. Senha</p>
+            <input type="password" id="senha" name="senha" placeholder="Digite Seu Nome Completo:">
+        </div>
+    </div>
+    <div class="container">
+        <div class="caixa">
+            <p> 4. Data de Nascimento </p>
+            <input type="date" id="date" name="Nascimento">
+        </div>
+        <div class="caixa">
+            <p> 5. Estado </p>
+            <input type="text" id="localização" name="estado" placeholder="Insira seu estado de origem:">
+        </div>
+    </div>
+    <div>
+        <div class="form-item">
+            <p> Gênero (opcional) </p>
+        </div>
+        <div class="checkbox">
+            <input type="radio" name="genero" value="masculino">
+            <label for="genero"> Masculino </label>
+            <input type="radio" name="genero" value="feminino">
+            <label for="genero"> Feminino </label>
+            <input type="radio" name="genero" value="Outro">
+            <label for="genero"> Outro </label>
+        </div>
+    </div>
+    <div>
+        <div class="form-item">
+            <p> Mensagem (opcional) </p>
+            <input class="obs" type="text" id="Name" name="Nome" placeholder="Digite Alguma Observação:">
+        </div>
+    </div>
+    <div class="button">
+        <button type="reset"> Finalizar Inscrição </button>
+    </div>
+   </form>
+</body>
+
+</html>
